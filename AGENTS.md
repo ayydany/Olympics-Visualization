@@ -14,12 +14,12 @@ A React, TypeScript, Vite and D3 dashboard of Summer Olympics data from 1896 to
 
 ## Commands
 
-Use Bun: `bun.lock` is the only lockfile, and the deploy workflow installs with
+Use pnpm, pinned in `package.json`. The deploy workflow installs with
 `--frozen-lockfile`.
 
-- `bun run dev` starts the dev server.
-- `bun run test --run` runs the tests once.
-- `bun run build` makes the production build.
+- `pnpm dev` starts the dev server.
+- `pnpm test --run` runs the tests once.
+- `pnpm build` makes the production build.
 
 Pushing to `master` deploys to GitHub Pages. That workflow only builds, so run
 the tests yourself first.

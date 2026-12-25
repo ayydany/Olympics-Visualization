@@ -25,7 +25,7 @@ The project has changed quite a bit since the first version. It is now a 100% Ty
 - **UI Components:** [Material UI](https://mui.com/)
 - **Grid Layout:** [React Grid Layout](https://github.com/STRML/react-grid-layout)
 - **Styling:** [Tailwind CSS](https://tailwindcss.com/), component CSS, and [Catppuccin](https://catppuccin.com/)
-- **Tooling:** Bun and npm scripts for local development, testing, and production builds
+- **Tooling:** pnpm for local development, testing, and production builds
 - **Deployment:** GitHub Pages through GitHub Actions
 
 ## Getting Started
@@ -33,7 +33,7 @@ The project has changed quite a bit since the first version. It is now a 100% Ty
 ### Prerequisites
 
 - [Node.js](https://nodejs.org/) (v18 or higher)
-- [npm](https://www.npmjs.com/) or [Bun](https://bun.sh/)
+- [pnpm](https://pnpm.io/)
 
 ### Installation
 
@@ -47,13 +47,13 @@ The project has changed quite a bit since the first version. It is now a 100% Ty
 2. Install dependencies:
 
    ```bash
-   npm install
+   pnpm install
    ```
 
 3. Start the development server:
 
    ```bash
-   npm run dev
+   pnpm dev
    ```
 
 ### Building for Production
@@ -61,12 +61,7 @@ The project has changed quite a bit since the first version. It is now a 100% Ty
 To create an optimized production build:
 
 ```bash
-npm run build
-```
-
-With Bun:
-```bash
-bun run build
+pnpm build
 ```
 
 ## License
