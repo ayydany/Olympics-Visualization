@@ -1,7 +1,5 @@
 # Olympics Visualization
 
-<a href="https://www.buymeacoffee.com/ayydany"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" width="217" height="60"></a>
-
 An interactive dashboard for exploring Summer Olympics data from 1896 to 2012.
 
 This visualization was initially developed as a project for the Masters Course Information Visualization at Lisbon Técnico but turned into sort of a hobby of mine.
@@ -72,3 +70,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ---
 Made with love by [ayydany](https://ayydany.com)
+
+If this helped you out, a coffee is always appreciated 😄
+
+<a href="https://www.buymeacoffee.com/ayydany"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" width="217" height="60"></a>
