@@ -1,5 +1,7 @@
 # Olympics Visualization
 
+[![Buy me a coffee](https://img.shields.io/badge/Buy_me_a_coffee-cba6f7?logo=buymeacoffee&logoColor=1e1e2e)](https://buymeacoffee.com/ayydany)
+
 An interactive dashboard for exploring Summer Olympics data from 1896 to 2012.
 
 This visualization was initially developed as a project for the Masters Course Information Visualization at Lisbon Técnico but turned into sort of a hobby of mine.
