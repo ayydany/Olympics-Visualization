@@ -21,5 +21,6 @@ Use pnpm, pinned in `package.json`. The deploy workflow installs with
 - `pnpm test --run` runs the tests once.
 - `pnpm build` makes the production build.
 
+Pull requests run the type check, tests and build (`.github/workflows/ci.yml`).
 Pushing to `master` deploys to GitHub Pages. That workflow only builds, so run
-the tests yourself first.
+the tests yourself before pushing there directly.
